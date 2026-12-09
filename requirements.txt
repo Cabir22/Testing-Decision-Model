@@ -1,0 +1,2 @@
+# Only needed for resizing large images (thx_eval.data_url). Everything else is standard library.
+Pillow>=10.0

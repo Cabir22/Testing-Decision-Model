@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# run and report outputs (inputs like valen_input.jsonl stay tracked)
+*/run/
+*/report/
+runs/
+reports/
+
+# large local data, never needed in the repo
+data/
+batch/
+*.zip
